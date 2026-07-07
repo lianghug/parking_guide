@@ -1,0 +1,62 @@
+<!-- 页面标题 -->
+<view class="page-title">{{regionName}}</view>
+
+<!-- 核心数据总览区 -->
+<view class="summary-section">
+  <view class="summary-card">
+    <view class="summary-item">
+      <text class="item-desc">车位总数</text>
+      <text class="item-num">{{total}}</text>
+    </view>
+    <view class="summary-divider"></view>
+    <view class="summary-item">
+      <text class="item-desc">占用车位</text>
+      <text class="item-num occupied">{{occupied}}</text>
+    </view>
+    <view class="summary-divider"></view>
+    <view class="summary-item">
+      <text class="item-desc">空闲车位</text>
+      <text class="item-num free">{{free}}</text>
+    </view>
+  </view>
+</view>
+
+<!-- 推荐车位 -->
+<view class="recommend-section" wx:if="{{recommendList.length}}">
+  <view class="section-title">推荐车位</view>
+  <view class="slot-grid">
+    <view 
+      class="slot-button recommend" 
+      wx:for="{{recommendList}}" 
+      wx:key="*this"
+      bindtap="goToNav"
+      data-slot="{{item}}"
+    >
+      {{item}}
+    </view>
+  </view>
+</view>
+<!-- 导航按钮 -->
+<view class="nav-btn-wrapper">
+  <button class="nav-btn" bindtap="goToNav">
+    导航到推荐车位
+  </button>
+</view>
+<!-- 所有车位 -->
+<view class="all-slots-section">
+  <view class="section-title">所有车位
+    <text class="green-dot">（绿色=空闲）</text>
+  </view>
+  <view class="slot-grid">
+    <view 
+      class="slot-button" 
+      wx:for="{{allSlots}}" 
+      wx:key="id"
+      bindtap="goToNav"
+      data-slot="{{item.id}}"
+      style="background-color: {{item.status === 'free' ? '#00CC66' : '#FF3333'}};"
+    >
+      {{item.id}}
+    </view>
+  </view>
+</view>

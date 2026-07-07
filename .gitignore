@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+parking_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 大文件 — 模型
+src/models/
+
+# 大文件 — 视频
+src/data/videos/
+
+# 临时文件
+*.bak
+*.tmp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 运行截图
+src/data/screenshots/
+
+# Claude
+.claude/

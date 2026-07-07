@@ -1,0 +1,9 @@
+# data.yaml
+# 相对路径：相对于当前 data.yaml 文件所在的目录
+path: ../dataset/images  # 从 data.yaml 所在目录向上一级，再进入 dataset/images
+
+train: train  # 等同于 ../dataset/images/train
+val: val      # 等同于 ../dataset/images/val
+
+names:
+  0: car

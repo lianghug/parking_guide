@@ -1,0 +1,42 @@
+<view class="nav-page">
+  <view class="top-bar">
+    <view class="title-wrap">
+      <text class="main-title">智能车位导航</text>
+      <text class="sub-title">目标车位：{{slotId || '未选择'}}</text>
+    </view>
+    <view class="status-tag">
+      <text class="tag-text">导航中</text>
+    </view>
+  </view>
+
+  <view class="page-wrap">
+    <canvas
+      type="2d"
+      id="navCanvas"
+      class="map-canvas"
+      catchtouchstart="onTouchStart"
+      catchtouchmove="onTouchMove"
+      catchtouchend="onTouchEnd"
+    ></canvas>
+
+    <!-- 仅保留路线列表，移除按钮 -->
+    <view class="bottom-panel">
+      <view class="panel-header">
+        <text class="panel-title">导航路线</text>
+      </view>
+
+      <scroll-view class="route-list" scroll-y enhanced show-scrollbar="{{false}}">
+        <view class="route-item" wx:for="{{instructions}}" wx:key="index">
+          <view class="item-num">{{index + 1}}</view>
+          <text class="item-text">{{item}}</text>
+        </view>
+        <view class="empty-tip" wx:if="{{!instructions.length}}">暂无导航路线，请选择车位</view>
+      </scroll-view>
+    </view>
+  </view>
+
+  <!-- 独立固定底部按钮，永远贴屏幕最下方 -->
+  <view class="fixed-btn-wrap">
+    <button class="refresh-btn" bindtap="onRefreshNav">重新规划路线</button>
+  </view>
+</view>

@@ -1,0 +1,309 @@
+[
+  {
+    "id": 0,
+    "x": 2775,
+    "y": 90,
+    "type": "entry",
+    "edges": [
+      {
+        "to": 1,
+        "direction": "forward",
+        "weight": 2.0
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "x": 2573,
+    "y": 94,
+    "type": "road",
+    "edges": [
+      {
+        "to": 2,
+        "direction": "forward",
+        "weight": 5.0
+      },
+      {
+        "to": 13,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "x": 1998,
+    "y": 99,
+    "type": "road",
+    "edges": [
+      {
+        "to": 3,
+        "direction": "forward",
+        "weight": 5.0
+      },
+      {
+        "to": 14,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "x": 1428,
+    "y": 100,
+    "type": "road",
+    "edges": [
+      {
+        "to": 4,
+        "direction": "forward",
+        "weight": 5.0
+      },
+      {
+        "to": 15,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "x": 838,
+    "y": 99,
+    "type": "road",
+    "edges": [
+      {
+        "to": 5,
+        "direction": "forward",
+        "weight": 5.0
+      },
+      {
+        "to": 16,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "x": 282,
+    "y": 99,
+    "type": "road",
+    "edges": [
+      {
+        "to": 18,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "x": 2575,
+    "y": 571,
+    "type": "road",
+    "edges": [
+      {
+        "to": 19,
+        "direction": "forward",
+        "weight": 6.0
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "x": 1986,
+    "y": 575,
+    "type": "road",
+    "edges": [
+      {
+        "to": 20,
+        "direction": "forward",
+        "weight": 6.0
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "x": 1419,
+    "y": 566,
+    "type": "road",
+    "edges": [
+      {
+        "to": 21,
+        "direction": "forward",
+        "weight": 6.0
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "x": 837,
+    "y": 568,
+    "type": "road",
+    "edges": [
+      {
+        "to": 22,
+        "direction": "forward",
+        "weight": 6.0
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "x": 296,
+    "y": 521,
+    "type": "road",
+    "edges": [
+      {
+        "to": 24,
+        "direction": "forward",
+        "weight": 6.0
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "x": 2571,
+    "y": 1157,
+    "type": "turn",
+    "edges": [
+      {
+        "to": 25,
+        "direction": "both",
+        "weight": 1.0
+      },
+      {
+        "to": 20,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "x": 1977,
+    "y": 1152,
+    "type": "turn",
+    "edges": [
+      {
+        "to": 26,
+        "direction": "both",
+        "weight": 1.0
+      },
+      {
+        "to": 21,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "x": 1416,
+    "y": 1140,
+    "type": "turn",
+    "edges": [
+      {
+        "to": 27,
+        "direction": "both",
+        "weight": 1.0
+      },
+      {
+        "to": 22,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "x": 844,
+    "y": 1139,
+    "type": "turn",
+    "edges": [
+      {
+        "to": 28,
+        "direction": "both",
+        "weight": 1.0
+      },
+      {
+        "to": 24,
+        "direction": "forward",
+        "weight": 5.0
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "x": 317,
+    "y": 1143,
+    "type": "turn",
+    "edges": [
+      {
+        "to": 30,
+        "direction": "forward",
+        "weight": 1.0
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "x": 2568,
+    "y": 1408,
+    "type": "road",
+    "edges": [
+      {
+        "to": 19,
+        "direction": "both",
+        "weight": 1.0
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "x": 1980,
+    "y": 1402,
+    "type": "road",
+    "edges": [
+      {
+        "to": 20,
+        "direction": "both",
+        "weight": 1.0
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "x": 1415,
+    "y": 1391,
+    "type": "road",
+    "edges": [
+      {
+        "to": 21,
+        "direction": "both",
+        "weight": 1.0
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "x": 834,
+    "y": 1408,
+    "type": "road",
+    "edges": [
+      {
+        "to": 22,
+        "direction": "both",
+        "weight": 1.0
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "x": 303,
+    "y": 1402,
+    "type": "exit",
+    "edges": []
+  }
+]

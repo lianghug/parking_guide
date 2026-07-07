@@ -1,0 +1,66 @@
+<!-- 顶部状态栏适配 -->
+<view class="status-bar"></view>
+
+<!-- 顶部导航栏 -->
+<view class="nav-container">
+  <view class="nav-title">智行泊导智能停车管理系统v1.0<view>
+  </view></view>
+</view>
+
+<!-- 新增：停车场地图区域（导航栏和总览区之间） -->
+<view class="map-section">
+  <view class="map-card">
+    <text class="map-title">停车场区域路线图</text>
+    <!-- 停车场地图 Canvas -->
+    <canvas 
+      type="2d" 
+      id="parkingCanvas" 
+      style="width:100%;height:220px;"
+    ></canvas>
+  </view>
+</view>
+
+<!-- 核心数据总览区 -->
+<view class="summary-section">
+  <view class="summary-card">
+    <view class="summary-item">
+      <text class="item-desc">车位总数</text>
+      <text class="item-num">{{total}}</text>
+    </view>
+    <view class="summary-divider"></view>
+    <view class="summary-item">
+      <text class="item-desc">占用车位</text>
+      <text class="item-num occupied">{{occupied}}</text>
+    </view>
+    <view class="summary-divider"></view>
+    <view class="summary-item">
+      <text class="item-desc">空闲车位</text>
+      <text class="item-num free">{{free}}</text>
+    </view>
+    <view class="summary-divider"></view>
+    <view class="summary-item">
+      <text class="item-desc">检测车辆</text>
+      <text class="item-num">{{carCount}}</text>
+    </view>
+  </view>
+</view>
+
+<!-- 分区概览区 -->
+<view class="region-section">
+  <view class="section-title">分区概览</view>
+  <view class="region-list">
+    <view 
+      class="region-card" 
+      wx:for="{{regions}}" 
+      wx:key="name"
+    >
+      <view class="region-header">
+        <view class="region-info">
+          <text class="region-name">{{item.name}}</text>
+          <text class="region-stats">总数 {{item.total}} · 占用 {{item.occupied}} · 空闲 {{item.free}}</text>
+        </view>
+        <button class="enter-btn" bindtap="goToRegionDetail" data-region="{{item}}">查看详情</button>
+      </view>
+    </view>
+  </view>
+</view>

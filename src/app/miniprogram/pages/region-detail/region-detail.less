@@ -1,0 +1,137 @@
+/* 页面标题 */
+.page-title {
+  text-align: center;
+  font-size: 36rpx;
+  font-weight: 600;
+  margin: 32rpx 0 16rpx 0;
+}
+
+/* 核心数据总览区 */
+.summary-section {
+  padding: 32rpx;
+  margin-bottom: 40rpx;
+}
+.summary-card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 48rpx 20rpx;
+  border-radius: 20rpx;
+  box-shadow: 0 8rpx 30rpx rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+.summary-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6rpx;
+  background: linear-gradient(90deg, #165dff 0%, #4080ff 100%);
+}
+.summary-item {
+  text-align: center;
+  flex: 1;
+}
+.summary-item .item-desc {
+  display: block;
+  font-size: 26rpx;
+  color: #666c83;
+  margin-bottom: 16rpx;
+  font-weight: 500;
+}
+.summary-item .item-num {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #1d2129;
+  letter-spacing: 2rpx;
+}
+.summary-item .item-num.occupied { color: #f53f3f; }
+.summary-item .item-num.free { color: #00b42a; }
+.summary-divider { width: 1rpx; height: 80rpx; background-color: #e5e6eb; }
+
+/* 容器 & 标题 */
+.container {
+  padding: 32rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 48rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 500;
+  margin-bottom: 12rpx;
+  text-align: left;
+}
+
+/* 网格布局 */
+.slot-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  justify-content: center; /* 居中整个网格 */
+}
+
+/* 车位小卡片样式 */
+.slot-button {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 14rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 24rpx;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* 空闲车位 */
+.slot-button.free {
+  background-color: #00CC66;
+}
+
+/* 占用车位 */
+.slot-button.occupied {
+  background-color: #FF3333;
+}
+
+/* 推荐车位（优先显示） */
+.slot-button.recommend {
+  background-color: #4169E1;
+  box-shadow: 0 4rpx 12rpx rgba(65, 105, 225, 0.3);
+}
+
+/* 悬浮效果 */
+.slot-button:hover {
+  transform: translateY(-2rpx);
+  box-shadow: 0 6rpx 16rpx rgba(0,0,0,0.2);
+}
+.green-dot {
+  color: #00CC66; /* 绿色 */
+  font-size: 32rpx; /* 圆点大小 */
+  vertical-align: middle;
+  margin-right: 6rpx;
+}
+/* 导航按钮区域 */
+.nav-btn-wrapper {
+  margin-top: 40rpx;
+  padding: 0 40rpx;
+  margin-bottom: 40rpx;
+}
+
+/* 导航按钮 */
+.nav-btn {
+  background: linear-gradient(90deg,#165dff,#4080ff);
+  color: #fff;
+  font-size: 30rpx;
+  border-radius: 50rpx;
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 20rpx rgba(22,93,255,0.25);
+}

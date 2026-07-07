@@ -1,0 +1,170 @@
+/* ========================================
+   画布固定700rpx，底部按钮悬浮贴屏幕底，消除空白
+   仅调整page-wrap与bottom-panel内部布局，其他代码完全保留
+   ======================================== */
+   .nav-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #f5f5f5;
+    /* 给底部fixed按钮留出高度，避免遮挡内容 */
+    padding-bottom: calc(88rpx + 30rpx + env(safe-area-inset-bottom));
+    box-sizing: border-box;
+  
+    .page-wrap {
+      flex: 1;
+      overflow-y: auto;
+      /* 新增：纵向排布，画布固定，底部面板自适应填充剩余空间 */
+      display: flex;
+      flex-direction: column;
+    }
+  
+    /* 顶部栏 */
+    .top-bar {
+      width: 100%;
+      height: 120rpx;
+      background: #ffffff;
+      padding: 20rpx 30rpx;
+      box-sizing: border-box;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  
+      .title-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 6rpx;
+  
+        .main-title {
+          font-size: 36rpx;
+          font-weight: 600;
+          color: #333;
+        }
+        .sub-title {
+          font-size: 26rpx;
+          color: #666;
+        }
+      }
+  
+      .status-tag {
+        padding: 8rpx 20rpx;
+        background: #4080ff;
+        border-radius: 40rpx;
+  
+        .tag-text {
+          font-size: 24rpx;
+          color: #fff;
+          font-weight: 500;
+        }
+      }
+    }
+  
+    /* 地图画布：固定高度不变 */
+    .map-canvas {
+      display: block;
+      width: 100%;
+      height: 700rpx;
+      background: #fff;
+      box-sizing: border-box;
+      /* 新增：禁止压缩画布高度 */
+      flex-shrink: 0;
+    }
+  
+    /* 底部信息面板：自适应高度，无min-height，内容少自动收缩 */
+    .bottom-panel {
+      width: 100%;
+      background: #ffffff;
+      border-radius: 32rpx 32rpx 0 0;
+      box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.05);
+      padding: 30rpx;
+      box-sizing: border-box;
+      margin-top: 20rpx;
+      /* 新增：面板纵向布局，路线区域填充剩余空间 */
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+  
+      .panel-header {
+        display: flex;
+        align-items: center;
+        gap: 12rpx;
+        margin-bottom: 20rpx;
+        /* 标题固定高度不压缩 */
+        flex-shrink: 0;
+  
+        .panel-title {
+          font-size: 32rpx;
+          font-weight: 600;
+          color: #333;
+        }
+      }
+  
+      .route-list {
+        width: 100%;
+        /* 把max-height替换为flex:1，填满标题与面板底部之间，固定在按钮上方 */
+        flex: 1;
+        overflow-y: auto;
+  
+        .route-item {
+          display: flex;
+          align-items: center;
+          gap: 20rpx;
+          padding: 16rpx 0;
+          border-bottom: 1rpx solid #f0f0f0;
+          &:last-child {
+            border-bottom: none;
+          }
+  
+          .item-num {
+            width: 48rpx;
+            height: 48rpx;
+            border-radius: 50%;
+            background: #4080ff;
+            color: #fff;
+            font-size: 24rpx;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+          }
+          .item-text {
+            font-size: 28rpx;
+            color: #666;
+            line-height: 1.5;
+            flex: 1;
+          }
+        }
+  
+        .empty-tip {
+          text-align: center;
+          font-size: 26rpx;
+          color: #ccc;
+          padding: 40rpx 0;
+        }
+      }
+    }
+  
+    /* 独立按钮容器：固定在屏幕最底部，永久贴底 */
+    .fixed-btn-wrap {
+      position: fixed;
+      left: 30rpx;
+      right: 30rpx;
+      bottom: calc(30rpx + env(safe-area-inset-bottom));
+      z-index: 99;
+  
+      .refresh-btn {
+        width: 100%;
+        height: 88rpx;
+        line-height: 88rpx;
+        background: #4080ff;
+        color: #fff;
+        border-radius: 44rpx;
+        font-size: 28rpx;
+        font-weight: 500;
+        border: none;
+        &::after {
+          border: none;
+        }
+      }
+    }
+  }
